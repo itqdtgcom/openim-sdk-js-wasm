@@ -43,10 +43,6 @@ export declare type SendGroupReadReceiptParams = {
     conversationID: string;
     clientMsgIDList: string[];
 };
-export declare type MarkMessagesAsReadByMsgIDParams = {
-    conversationID: string;
-    clientMsgIDList: string[];
-};
 export declare type GetGroupMessageReaderParams = {
     conversationID: string;
     clientMsgID: string;
@@ -395,4 +391,25 @@ export declare type SetConversationMsgDestructParams = {
 export declare type SetConversationMsgDestructTimeParams = {
     conversationID: string;
     msgDestructTime: number;
+};
+export declare type GetGroupApplicationListParams = {
+    groupID: string[];
+    handleResults: number[];
+    offset: number;
+    count: number;
+};
+export declare type GetFriendApplicationListAsRecipientParams = {
+    handleResults: number[];
+    offset: number;
+    count: number;
+};
+export declare type GetFriendApplicationListAsApplicationParams = {
+    offset: number;
+    count: number;
+};
+export declare type GetFriendApplicationUnhandledCountParams = {
+    time: number;
+};
+export declare type GetSelfUnhandledApplyCountParams = {
+    time: number;
 };

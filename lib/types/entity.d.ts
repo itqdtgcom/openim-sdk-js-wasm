@@ -1,5 +1,5 @@
 import { CbEvents } from '../constant';
-import { GroupType, SessionType, MessageType, Platform, MessageStatus, GroupStatus, GroupVerificationType, AllowType, GroupJoinSource, GroupMemberRole, MessageReceiveOptType, GroupAtType, LogLevel, ApplicationHandleResult, Relationship, OnlineState } from './enum';
+import { GroupType, SessionType, MessageType, Platform, MessageStatus, GroupStatus, GroupVerificationType, AllowType, GroupJoinSource, GroupMemberRole, MessageReceiveOptType, GroupAtType, LogLevel, ApplicationHandleResult, Relationship, OnlineState, AddFriendPermission } from './enum';
 export declare type WSEvent<T = unknown> = {
     event: CbEvents;
     data: T;
@@ -95,6 +95,7 @@ export declare type SelfUserInfo = {
     nickname: string;
     userID: string;
     globalRecvMsgOpt: MessageReceiveOptType;
+    addFriendPermission: AddFriendPermission;
 };
 export declare type PartialUserInfo = {
     userID: string;
