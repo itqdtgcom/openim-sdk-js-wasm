@@ -372,6 +372,7 @@ export declare type RevokedInfo = {
     ex: string;
 };
 export declare type ReceiptInfo = {
+    conversationID: string;
     userID: string;
     groupID: string;
     msgIDList: string[];
