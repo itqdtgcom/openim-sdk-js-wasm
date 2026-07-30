@@ -62,6 +62,8 @@ export declare type SendMsgParams = {
     offlinePushInfo?: OfflinePush;
     message: MessageItem;
     isOnlineOnly?: boolean;
+    notOfflinePush?: boolean;
+    notUnreadCount?: boolean;
 };
 export declare type SetMessageLocalExParams = {
     conversationID: string;
