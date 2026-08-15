@@ -1,5 +1,5 @@
-## 引用（v3.8.3-patch.14-20-g90b51cdf）
+## 引用（v3.8.3-patch.14-21-gc38559e8）
 
 - `@openim/wasm-client-sdk`: `git+http://qdtg.com:43000/FeiZhou/openim-sdk-js-wasm.git#main`  
-  版本：`3.8.3-patch.14-20-g90b51cdf`
-  说明：WASM 客户端 SDK；修复在线状态订阅 `equal` 写反导致 `OnUserStatusChanged` 不回调（PC 上线横幅需重启才出现）
+  版本：`3.8.3-patch.14-21-gc38559e8`
+  说明：WASM 导出 `getLoginUserID`（对齐 JS API）；切空间 reload 后可读取当前登录 userID，避免重复 login 触发 10102
