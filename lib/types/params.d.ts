@@ -59,9 +59,14 @@ export declare type GetGroupMemberParams = {
 export declare type SendMsgParams = {
     recvID: string;
     groupID: string;
+    /**
+     * 离线推送文案。未传（null/undefined）时该消息不推送离线通知（等价 notOfflinePush: true），
+     * 消息照常落库并计未读；传空对象 {} 时照常推送，空 title 由服务端按消息类型中文兜底。
+     */
     offlinePushInfo?: OfflinePush;
     message: MessageItem;
     isOnlineOnly?: boolean;
+    /** 显式关闭离线推送，优先级高于 offlinePushInfo 的 null 映射。 */
     notOfflinePush?: boolean;
     notUnreadCount?: boolean;
 };
